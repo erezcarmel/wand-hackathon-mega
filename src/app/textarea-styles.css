@@ -1,0 +1,14 @@
+/* Custom styles for textarea */
+textarea::placeholder {
+  color: #6b7280 !important; /* gray-500 */
+  opacity: 1;
+}
+
+textarea {
+  color: #1f2937 !important; /* gray-800 */
+}
+
+textarea:disabled {
+  background-color: #f3f4f6; /* gray-100 */
+  color: #4b5563 !important; /* gray-600 */
+}

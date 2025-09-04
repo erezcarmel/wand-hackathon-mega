@@ -1,4 +1,7 @@
 @import "tailwindcss";
+@import "./hide-devtools.css";
+@import "./textarea-styles.css";
+@import "./theme.css";
 
 :root {
   --background: #ffffff;

@@ -1,36 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Workflow Assistant
+
+A Next.js application that allows users to input prompts, receive workflow suggestions from an AI orchestrator, visualize workflows, and run workflow sequences.
+
+## Features
+
+- Input prompts to request AI assistance
+- Receive suggested workflows from the backend
+- Visualize workflows in an interactive diagram
+- Run workflow sequences
+
+## Tech Stack
+
+- Next.js 14 with App Router
+- React 19
+- TypeScript
+- Tailwind CSS
+- ReactFlow for workflow visualization
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js 18.17 or later
+
+### Installation
+
+1. Clone the repository
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+src/
+├── app/
+│   ├── api/            # Mock API endpoints
+│   ├── globals.css     # Global styles
+│   ├── layout.tsx      # Root layout
+│   └── page.tsx        # Main page
+├── components/         # React components
+│   ├── Layout.tsx
+│   ├── PromptInput.tsx
+│   ├── WorkflowList.tsx
+│   └── WorkflowVisualizer.tsx
+├── context/           # React context for state management
+│   └── WorkflowContext.tsx
+├── services/          # API services
+│   └── api.ts
+└── types/             # TypeScript type definitions
+    └── index.ts
+```
 
-## Learn More
+## Backend Integration
 
-To learn more about Next.js, take a look at the following resources:
+This frontend application is designed to work with a backend AI orchestrator that:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Receives prompts from users
+2. Suggests workflows based on the prompt
+3. Provides workflow details for visualization
+4. Executes workflow sequences
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The application includes mock API endpoints for development and testing purposes.
 
-## Deploy on Vercel
+## License
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
